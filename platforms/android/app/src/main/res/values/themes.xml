@@ -1,8 +1,9 @@
 <resources>
-    <style name="LibraryTheme" parent="android:style/Theme.Material.Light.NoActionBar">
-        <item name="android:colorAccent">#006657</item>
-        <item name="android:windowBackground">#FAFAF7</item>
-        <item name="android:windowLightStatusBar">true</item>
-        <item name="android:statusBarColor">#FAFAF7</item>
+    <style name="LibraryBase" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/accent_ink</item>
+        <item name="android:windowBackground">@color/surface_page</item>
+        <item name="android:statusBarColor">@color/launcher_base</item>
+        <item name="android:navigationBarColor">@color/launcher_base</item>
     </style>
+    <style name="LibraryTheme" parent="LibraryBase"/>
 </resources>

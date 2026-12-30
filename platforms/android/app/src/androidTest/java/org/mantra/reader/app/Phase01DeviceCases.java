@@ -9,10 +9,9 @@ import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.RadioButton;
 import android.widget.TextView;
 import java.io.File;
-import java.util.concurrent.atomic.AtomicReference;
+
 
 final class Phase01DeviceCases {
     private final Instrumentation runner;
@@ -32,8 +31,8 @@ final class Phase01DeviceCases {
         return total;
     }
 
-    private static TextView find(View root, String text) {
-        if (root instanceof TextView && text.contentEquals(((TextView) root).getText()))
+    static TextView find(View root, String text) {
+        if (root instanceof TextView && (text.contentEquals(((TextView) root).getText()) || text.equals(root.getContentDescription())))
             return (TextView) root;
         if (root instanceof ViewGroup) {
             ViewGroup group = (ViewGroup) root;
@@ -76,25 +75,11 @@ final class Phase01DeviceCases {
             android.os.SystemClock.sleep(50);
         }
         runner.waitForIdleSync();
-        AtomicReference<Throwable> error = new AtomicReference<>();
-        runner.runOnMainSync(() -> {
-            try {
-                View root = activity.getWindow().getDecorView();
-                if (find(root, "Library") == null) throw new AssertionError("Title");
-                for (String label : new String[]{"Comics", "Novels", "Comics"}) {
-                    RadioButton button = (RadioButton) find(root, label);
-                    if (!button.isShown() || !button.isEnabled() || !button.isFocusable())
-                        throw new AssertionError(label);
-                    button.performClick();
-                    String empty = "No " + label.toLowerCase(java.util.Locale.ROOT) + " in your library";
-                    if (!button.isChecked() || !find(root, empty).isShown()) throw new AssertionError(empty);
-                }
-            } catch (Throwable problem) {
-                error.set(problem);
-            } finally {
-                activity.finish();
-            }
-        });
-        if (error.get() != null) throw new AssertionError(error.get());
+        try {
+            Phase04DeviceCases cases=new Phase04DeviceCases(runner);
+            cases.mediaSmoke(activity);
+        } finally {
+            runner.runOnMainSync(activity::finish);
+        }
     }
 }

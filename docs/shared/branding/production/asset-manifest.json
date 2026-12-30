@@ -1,0 +1,293 @@
+{
+  "approval": null,
+  "color": "sRGB",
+  "copyright": "Copyright 2022 The Inter Project Authors (https://github.com/rsms/inter-tight)",
+  "files": {
+    "docs/shared/branding/production/icons/back.svg": {
+      "bytes": 196,
+      "sha256": "28f04fb9dda9f58dfb0ae241d86483bdb2d51a2fcb12046a57ff6d6fe2b8864d"
+    },
+    "docs/shared/branding/production/icons/book_open.svg": {
+      "bytes": 226,
+      "sha256": "210a7d76a3f24315a25785a8bb4cb75bb6765e5fdf455636bb86a69d69b2f9c1"
+    },
+    "docs/shared/branding/production/icons/book_spine.svg": {
+      "bytes": 216,
+      "sha256": "716f0f825806b25e578e11fa5c386748ec9676c376c7be5adb167dcf18e8ef82"
+    },
+    "docs/shared/branding/production/icons/bookmark.svg": {
+      "bytes": 194,
+      "sha256": "c50796840b80c7d7d46c72c1e6a9197623012b1f518eba817b3f2e119bb3eeb6"
+    },
+    "docs/shared/branding/production/icons/check.svg": {
+      "bytes": 188,
+      "sha256": "688bc86234413acfdcc9e7440e159f3d0920ff548d1dc27a6fc14295f832636e"
+    },
+    "docs/shared/branding/production/icons/clock.svg": {
+      "bytes": 223,
+      "sha256": "ec685d5a58fd4430b2c58ca6aee19cce62aadee059124eb9b014116ddcc16ec3"
+    },
+    "docs/shared/branding/production/icons/download.svg": {
+      "bytes": 211,
+      "sha256": "e5da3391c7b9dae15a5f676e2e6edaed008d48788ef6e12f21f229e731ce9041"
+    },
+    "docs/shared/branding/production/icons/filter.svg": {
+      "bytes": 198,
+      "sha256": "2647824ef70afcb542769016df06e6fe687ae2d852eda589dd14d50882e4035d"
+    },
+    "docs/shared/branding/production/icons/heart.svg": {
+      "bytes": 214,
+      "sha256": "220901bcc99f4efad66d07ba881c550504959b1487a57243cfee0fafa901089e"
+    },
+    "docs/shared/branding/production/icons/menu.svg": {
+      "bytes": 195,
+      "sha256": "02705645de1ba8df600517486a5d2f1e93db99cbd36e755f795ce9497ac4655c"
+    },
+    "docs/shared/branding/production/icons/more.svg": {
+      "bytes": 198,
+      "sha256": "d0e13a4237ae402a19a97eda3dc0f1cfe56f596a856804adff146e6b5c184fbe"
+    },
+    "docs/shared/branding/production/icons/search.svg": {
+      "bytes": 221,
+      "sha256": "3ca85e3dc763ad2ff22f17452a747905d20d4699a1edc625ffc6a2dafaae5be5"
+    },
+    "docs/shared/branding/production/icons/shield.svg": {
+      "bytes": 204,
+      "sha256": "d85ddfce3c637246c304237d92d6f8bb643b5212b391ad8df506e484b966243d"
+    },
+    "docs/shared/branding/production/icons/sort.svg": {
+      "bytes": 220,
+      "sha256": "cc9595e70ae05cf4d6410293c486b7432dfc86ebc7173d41cd46521595f71e6c"
+    },
+    "docs/shared/branding/production/icons/source.svg": {
+      "bytes": 227,
+      "sha256": "76567eaf629cc2e7f5edc3f6980c350c4b88706fb261d39ec773f0be2a16b60e"
+    },
+    "docs/shared/branding/production/icons/star.svg": {
+      "bytes": 226,
+      "sha256": "a7eb110d85b571c44b3827918dd9dce17f789cb6a5ead530cd69ca6e6cd227a6"
+    },
+    "docs/shared/branding/production/icons/status.svg": {
+      "bytes": 196,
+      "sha256": "1ee7f0c1ae85cca6b04b48efbedcd879c76aebd42b82e50e4c65a97f073f3f15"
+    },
+    "docs/shared/branding/production/icons/storage.svg": {
+      "bytes": 206,
+      "sha256": "3cf5257f240dd3ef4b8dc82da69256755f5d2db2a3ed120967325390bcc5422f"
+    },
+    "docs/shared/branding/production/mark-dark.svg": {
+      "bytes": 207,
+      "sha256": "86d2d0dd025a4a7462687bd6d30625752c7b1e450ad8c602e63e8fbf11dba76d"
+    },
+    "docs/shared/branding/production/mark-light.svg": {
+      "bytes": 207,
+      "sha256": "4610213dc154d027696df0cf6072e90da620814f912fe2966f6e3df060afbfe4"
+    },
+    "docs/shared/branding/production/mark-mono.svg": {
+      "bytes": 207,
+      "sha256": "688da5f77d448b128c0a9324a3055d8088fd9d8098e0c6264e9e3305015e10a3"
+    },
+    "docs/shared/branding/production/stacked-lockup-dark.svg": {
+      "bytes": 19660,
+      "sha256": "f5b82865c0b87ef0b6d9685531bc6a039d1e8a8899095e8d03cfb2ae144f5519"
+    },
+    "docs/shared/branding/production/stacked-lockup-light.svg": {
+      "bytes": 19660,
+      "sha256": "f48c4f8dc29a82f08b81e8e0b720211d7b813f3141021b9a2a8303e5b8fd7373"
+    },
+    "docs/shared/branding/production/stacked-lockup-mono.svg": {
+      "bytes": 19660,
+      "sha256": "2b585039c440d72df9d3e1d865593d3874aa55d8329ecdd91a92616028f66a55"
+    },
+    "docs/shared/branding/production/store-icon-512.png": {
+      "bytes": 10591,
+      "sha256": "8da211a818fe6fcc5eb3e67058696abd0483f838d0dcb622ea995ab7ebf0fc90"
+    },
+    "docs/shared/branding/production/tagline-lockup-dark.svg": {
+      "bytes": 19479,
+      "sha256": "cd2fce6c08247f8c5bb2f15bd9704ce10edf70ecf2c107e9aef4c0e1d653f87a"
+    },
+    "docs/shared/branding/production/tagline-lockup-light.svg": {
+      "bytes": 19479,
+      "sha256": "430bbba194d16c9abc5a0ff8aa2156aef4d6bc831ea5d58ccde7516b692490c3"
+    },
+    "docs/shared/branding/production/tagline-lockup-mono.svg": {
+      "bytes": 19479,
+      "sha256": "a191525ecb6090e8816e0b9e1a8b8d5b8fa11dd32342a88cda0386b966799460"
+    },
+    "docs/shared/branding/production/wordmark-dark.svg": {
+      "bytes": 4148,
+      "sha256": "b686839db859c3930c9439fdc826fe74d40f18f425028a5d8a56f50d0516295c"
+    },
+    "docs/shared/branding/production/wordmark-light.svg": {
+      "bytes": 4148,
+      "sha256": "2435507a3785b26402b36fe83bc5bd703478079747d87368df21fcb6ebb56070"
+    },
+    "docs/shared/branding/production/wordmark-mono.svg": {
+      "bytes": 4148,
+      "sha256": "775deec9806cfce255f9f9d4baafeccb59525f3a9b7c53a0609685926021be15"
+    },
+    "platforms/android/app/src/main/res/drawable/ic_mantra_foreground.xml": {
+      "bytes": 440,
+      "sha256": "f43a492c703e417b398f0b0aa5a482591d4d74d92d34a900aebc4d25b9bf0826"
+    },
+    "platforms/android/app/src/main/res/drawable/ic_mantra_mono.xml": {
+      "bytes": 440,
+      "sha256": "199ff87ddf1bea5b2904c0d1867965e7872fe6040bbcc8f65b2f5779d0231832"
+    },
+    "platforms/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml": {
+      "bytes": 207,
+      "sha256": "7e869ea4dd1a8870e72db850c41f5536d6270e0bd70a2379306e2fe329d9a2a7"
+    },
+    "platforms/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml": {
+      "bytes": 207,
+      "sha256": "7e869ea4dd1a8870e72db850c41f5536d6270e0bd70a2379306e2fe329d9a2a7"
+    },
+    "platforms/android/app/src/main/res/mipmap-anydpi-v33/ic_launcher.xml": {
+      "bytes": 264,
+      "sha256": "ad4527b0a7361a1c5c462e2dee49160b0665b03949d34370844bb2e1c2d35ac5"
+    },
+    "platforms/android/app/src/main/res/mipmap-anydpi-v33/ic_launcher_round.xml": {
+      "bytes": 264,
+      "sha256": "ad4527b0a7361a1c5c462e2dee49160b0665b03949d34370844bb2e1c2d35ac5"
+    },
+    "platforms/android/app/src/main/res/mipmap-hdpi/ic_launcher.png": {
+      "bytes": 2798,
+      "sha256": "cd94759486ef86453432b5d23ba6bb4f16369dfaf36b6b780fd67bc9b5f8c74e"
+    },
+    "platforms/android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png": {
+      "bytes": 2021,
+      "sha256": "7c8937e354e7f1fc1969599620cb3b2823f55d773197c4431c86a4f252917631"
+    },
+    "platforms/android/app/src/main/res/mipmap-mdpi/ic_launcher.png": {
+      "bytes": 2009,
+      "sha256": "bb0012590750889a68b0e68cee0afe97b3da62c9a497345d1f3b2db6cd47beb4"
+    },
+    "platforms/android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png": {
+      "bytes": 1377,
+      "sha256": "d9d52301ba0e83f7ba81fb2039edf86b49f26f1f54b550dfb9d27922b562ba7f"
+    },
+    "platforms/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png": {
+      "bytes": 3884,
+      "sha256": "a527713c2195fe8460daf1dca1dacdef6e7e3eb24ec75111ca717b9e969067a8"
+    },
+    "platforms/android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png": {
+      "bytes": 2690,
+      "sha256": "d81f51a46ddc623c80099994fb496d102d70134fa1529b2f51bc896c05094e98"
+    },
+    "platforms/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png": {
+      "bytes": 5515,
+      "sha256": "9a7b0dacf88922803fb67f66e3bdb6563c3d9a1d2e5cf619d9ba182b4a729a27"
+    },
+    "platforms/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png": {
+      "bytes": 4164,
+      "sha256": "2f9101282f38c1f3f33ac75d1d6f3626003ac8712cda0eb45a630ba1a5eed0db"
+    },
+    "platforms/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png": {
+      "bytes": 7046,
+      "sha256": "e1d2dc774fe4621d464a37f2b35e7fdc7cb3ff2ddc5b12fad502d7048378c8af"
+    },
+    "platforms/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png": {
+      "bytes": 5618,
+      "sha256": "d15ade2183e549914381a35305f7c7a6fa5ff3f4ef8d78c64a6e4ff60a320e08"
+    },
+    "platforms/android/ui-android/src/main/assets/notices/inter-tight-ofl.txt": {
+      "bytes": 4383,
+      "sha256": "50240ab035cf1b6b3307940235481d515c4b6de3ab1fa843dbe59e7892cb9d58"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_back.xml": {
+      "bytes": 341,
+      "sha256": "09485cad28ccf2779d04d9704b8a6ea53957793608beec1ffa2511992cc46207"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_book_open.xml": {
+      "bytes": 371,
+      "sha256": "c95730f0ddee3f43fe51c6dc46ea914e3f70b8ee8d8cb18a641000805d9b519b"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_book_spine.xml": {
+      "bytes": 361,
+      "sha256": "16ed49b63c79b64730ffaf9a1ad02d7a5ad910946c7b6da6c506ad6bc06e7c85"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_bookmark.xml": {
+      "bytes": 339,
+      "sha256": "2b6d4350de3e93f86fde99215894e9b54043b3cdac14a6fb613f6b5ea1f969f1"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_check.xml": {
+      "bytes": 333,
+      "sha256": "31548f6dbb812c5c7a85dd556acc5dde78552ac7ab38a86972b283ddbc2e4a2d"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_clock.xml": {
+      "bytes": 368,
+      "sha256": "29b6c22a15bfad0d8d7d78358d7cd4cd4975e9fc770e1923a145fb06a9c5cb42"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_download.xml": {
+      "bytes": 356,
+      "sha256": "db499f7118eac7c2496989e190410355e66ef9c72363711d1002ad8460ec699b"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_filter.xml": {
+      "bytes": 343,
+      "sha256": "d9a00af24133ea67f14b90c8da9297e1729d2b13749b7fd268d8c04be7b85507"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_heart.xml": {
+      "bytes": 359,
+      "sha256": "5178e0176887fc5def961c8031376cd9cc75ff7da3582357732d8d93d8e83e02"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_menu.xml": {
+      "bytes": 340,
+      "sha256": "a639b73b1cf1c82c94222e2359c26babfe6cfb5c555b74d78e0c891c0d731334"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_more.xml": {
+      "bytes": 343,
+      "sha256": "53047fb5201d2ba73dbcdf3083a2641eec3396df1ec042061e2ccb07ef8550dc"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_search.xml": {
+      "bytes": 366,
+      "sha256": "7ef9fb7f0ea58ad35392c154569353d7d5cded6b4dd39af91284c04e8e8ceeb1"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_shield.xml": {
+      "bytes": 349,
+      "sha256": "fe656482fdb45f992e0c0d83ae8d83818d5dd44af2fe2066bd156ad3f46614c1"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_sort.xml": {
+      "bytes": 365,
+      "sha256": "81904da1dcead24b02c673a40415aae549529e370b16e6f6fe46c553e88c4a82"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_source.xml": {
+      "bytes": 372,
+      "sha256": "a926d81ac0bfb3f8a5d6c34a37e43c74453cfb1f1b657135acf33d1a1cf53577"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_star.xml": {
+      "bytes": 371,
+      "sha256": "ce83d46a96b566d9121f3c76f21af6c75cb8b3d2bc917f40b0ba5e229cad67dd"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_status.xml": {
+      "bytes": 341,
+      "sha256": "f5b682ad722f227ee9f104bbc6daabef6f8af691af7ff5ddb7a3fe4984e120b4"
+    },
+    "platforms/android/ui-android/src/main/res/drawable/ic_storage.xml": {
+      "bytes": 351,
+      "sha256": "3ffca66a5d61cb961ae48b89aa5db94c5db2d1cbcc9807927877a8e859427fbf"
+    },
+    "platforms/android/ui-android/src/main/res/font/mantra_display_bold.ttf": {
+      "bytes": 310380,
+      "sha256": "af1f1af9d28c2be99948af69d9d4815a8a455db4ee2fac8b654ac5938c7d2ce9"
+    }
+  },
+  "font": "Inter Tight 3.004 static 700 renamed Mantra Display Bold",
+  "glyphs": 2504,
+  "inputs": {
+    "InterTight[wght].ttf": "b81b73dcb64df3c230cabade7df6c5773bf863233f24c9ee51087519f1f88b6f",
+    "OFL.txt": "50240ab035cf1b6b3307940235481d515c4b6de3ab1fa843dbe59e7892cb9d58",
+    "mantra-mark.svg": "7a0302f59226b7a72fc8ac93da8baf08600803ec23959631ae253d428f30efb2"
+  },
+  "license": "OFL-1.1",
+  "radius": 31.34086788842964,
+  "samples": "Mantra Stories without boundaries. Vi\u1ec7t \u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac \u0420\u0443\u0441\u0441\u043a\u0438\u0439 e\u0301",
+  "source": "https://github.com/google/fonts/tree/fac60545cc0de9d4eff6eb5b1ab88bcdfc9ecc69/ofl/intertight",
+  "status": "Lab only, publisher clearance pending",
+  "store": "512x512, 290px ink",
+  "tools": [
+    "fonttools==4.61.1",
+    "Pillow==12.1.0",
+    "uharfbuzz==0.53.2"
+  ]
+}

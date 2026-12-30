@@ -1,5 +1,7 @@
 # Android implementation state
 
+**Phase 04** · [User authorization](../../planning/prompts/ANDROID_PHASE_04_BEGIN.txt) · [Host evidence and remaining gates](PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes). Four phases started. Eight of 75 checkpoints verified. P03-C remains open in full. Earlier stop instructions below describe their original checkpoints.
+
 2026-12-29 · [Continuation](../../planning/prompts/ANDROID_PHASE_03_CONTINUE_20261229_180403_241.txt) · Phase 03 open. P03-A and B verified. Both signed lanes passed the former activation failures and all 80 candidate process recoveries passed. [M36T startup](PROGRESS.md#phase-03-readiness-comparison) missed cold frame and warm readiness. A System UI nonresponse blocked the controlled repeat. No Phase 04 work.
 
 2026-12-27 · [User amendment](../../planning/prompts/ANDROID_PHASE_01_24_EMULATOR_AMENDMENT_20261227.md) · [Emulator-only verification](ROADMAP.md#emulator-verification) applies to all 24 Android phases through release and maintenance. Earlier waiver and resumption instructions are historical. QA owns emulator coverage under OPEN-005/LIM-005. At amendment time Phase 02 remained open. The initial baseline repeat is recorded in the Phase 02 evidence.
@@ -11,13 +13,13 @@
 | Field | Current value |
 | --- | --- |
 | Actual repository state | Android 01 and 02 complete under the emulator amendment. Android 03 in verification. [Candidate](PROGRESS.md#phase-03-candidate-verification) passed both signed activation graphs and the raw SQL regressions. [Phase 02 exit](PHASE_02_EVIDENCE.md#phase-02-exit). |
-| Active implementation phase and prompt | [Phase 03](phases/PHASE_03.md) · [Command](../../planning/prompts/ANDROID_PHASE_03_20261229_065332.txt) |
+| Active implementation phase and prompt | [Phase 04](phases/PHASE_04.md) · [Command](../../planning/prompts/ANDROID_PHASE_04_BEGIN.txt) |
 | Verified inputs | [Canonical wording](../../planning/USER_REQUIREMENTS.md), [mapped requirements](../../shared/REQUIREMENTS_MATRIX.md#stage-08-android-delivery-assignments), accepted architecture and the Phase 13/20/21/22 handoffs, plus the Phase 08 directory contract. [Audit](../../planning/audits/STAGE_08_ANDROID_ROADMAP.md#phases-2324-brief-batch-verification) |
 | Completed work | Roadmap and 24 verified briefs, 75 ordered task checkpoints, 35 gates, 771 assignment pairs. [Phase 23](phases/PHASE_23.md) · [Phase 24](phases/PHASE_24.md) · [Stage 08 exit](../../planning/audits/STAGE_08_ANDROID_ROADMAP.md#stage-08-exit-and-stage-09-entry-readiness) |
-| Incomplete checkpoints | 03 active. P03-A and P03-B passed at the port boundary. P03-C remains open. 04–24 pending. P02-A/B/C verified. Transport limits remain with QA. Track the 75 internal tasks in [progress](PROGRESS.md). |
+| Incomplete checkpoints | 04 active. P03-A and P03-B passed at the port boundary. P03-C remains open. P04-A/B/C host checks passed, qualification pair built and lab-signed. Emulator and production evidence pending. 05–24 pending. P02-A/B/C verified. Transport limits remain with QA. Track the 75 internal tasks in [progress](PROGRESS.md). |
 | Verification and blockers | Host handoff/fixture replay and planning verification passed. Release files and licenses, live cloud/official scopes, real producer and demo fixtures, emulator and assistive proof and signed launch and expansion waves remain named open evidence. [Owners and evidence](../../planning/audits/STAGE_08_ANDROID_ROADMAP.md#open-evidence-at-the-stage-08-boundary) |
 | Significant planning decisions | AND-DEC-069/070 bind exact candidate, emulator, source/license and launch receipts. AND-DEC-071 reuses Phase 08 data and policy releases for actual waves after the compatible P23-C gate. [Phase 23](DECISIONS.md#stage-08-phase-23-brief-decisions) · [Phase 24](DECISIONS.md#stage-08-phase-24-brief-decisions) |
-| Exact resumption | P03-C · QA and storage verify candidate.sha256 and signedcandidate, repeat the [offline readiness comparison](PROGRESS.md#phase-03-readiness-comparison) on a stable matching API 36 host. Preserve both failed and interrupted series. Finish Phase 03 before advancing. |
+| Exact resumption | P03-C · QA and storage verify candidate.sha256 and signedcandidate, repeat the [offline readiness comparison](PROGRESS.md#phase-03-readiness-comparison) on a stable matching API 36 host. Preserve both failed and interrupted series. User authorized 04 independently. QA verify the matching Phase 04 app and observer receipt on isolated AVDs then run every lab suite and manual replay in the brief. Stop at 04. |
 
 ## Phase 01 evidence
 

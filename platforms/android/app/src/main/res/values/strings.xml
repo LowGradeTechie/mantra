@@ -1,10 +1,7 @@
 <resources>
+    <color name="launcher_base">#0A0A0C</color>
+    <string name="tagline">Stories without boundaries.</string>
     <string name="app_name">Mantra</string>
-    <string name="library">Library</string>
-    <string name="comics">Comics</string>
-    <string name="novels">Novels</string>
-    <string name="empty_comics">No comics in your library</string>
-    <string name="empty_novels">No novels in your library</string>
     <string name="opening">Opening local library…</string>
     <string name="retry_storage">Local storage unavailable. Tap to retry.</string>
 </resources>

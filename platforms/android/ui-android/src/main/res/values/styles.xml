@@ -1,0 +1,6 @@
+<resources>
+    <style name="ShellBody" parent="android:style/TextAppearance.Material.Body1">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+</resources>

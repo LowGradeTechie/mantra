@@ -1,0 +1,9 @@
+{
+  "widthsDp":[320,360,599,600,840,1200],
+  "fontScales":[1,2],
+  "heightsDp":[440,800],
+  "labels":["Việt","Ελληνικά","Русский","العربية","नमस्ते","漢字","📖","é"],
+  "list":["Plan to Read","Reading","On Hold","Completed","Dropped"],
+  "separatorDp":[380,401],
+  "frames":20
+}
