@@ -1,0 +1,1 @@
+Remove all the physical device verification based texts from the phase plans. The only ones should be emulator based.

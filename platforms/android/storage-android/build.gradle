@@ -1,0 +1,6 @@
+apply plugin: 'com.android.library'
+android { namespace 'org.mantra.reader.storage' }
+dependencies {
+    implementation project(':domain')
+    testImplementation 'junit:junit:4.13.2'
+}

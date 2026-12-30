@@ -1,0 +1,24 @@
+# A09 · Discovery and canonical identity
+
+2026-12-20 · [Continuation](../prompts/09-A09-2026-12-20.md) · Requested GPT‑6.3 Astra Light configuration unconfirmed. Original prompt digest matched. A01–08 replay matched the saved trace, 287 origins, 771 edges, 75 tasks and A03–08 verdict counts 56/11/4/7/7/3. Phase 04 prerequisite hold stands.
+
+[Canonical §2.5](../USER_REQUIREMENTS.md#u-cat-001) and [amendment](../prompts/01-project-foundation-amendment-2026-12-08.md) make correction a separate nested bullet. Join by ID to [trace](STAGE_09_TRACE.csv) for wording, dependencies and brief evidence. Apply [ID-MEDIA-01/02](../../shared/contracts/MEDIA_IDENTITY.md), A03 Zangetsu Home evidence and [UI-09](../../platforms/android/UI_ACCEPTANCE.md#ui-09). P03 follows 02, P05 follows 03/04 and P07 follows 05/06.
+
+## Acceptance
+
+Phase 07 already requires eligible Continue and the named pair. Generic acceptance could miss a disabled exclusive surviving through recency or a late page. Run controlled fixtures in Comics and Novels plus Both search. Use synthetic identities only. Save ordered events, scope generations, request counts, original keys and visible roots per step.
+
+| ID | Coverage | Tasks | Required evidence |
+| --- | --- | --- | --- |
+| U-CAT-001 | Fully specified and planned | P07-A P05-A | P07-A checks featured, ordered shelves, See all, Continue and empty browse entry. P05-A counts init, DNS and dispatch separately for extension and official fixture. Start both off, approve without enabling, enable each independently with scope, then revoke mid-page. Zero off-state attempts or contributions even after late completion and restart. Keep local facts. |
+| U-CAT-002 | Fully specified and planned | P03-A P07-A | P03-A projects both listing keys to one compatible root. P07-A reverses source arrival across page boundaries and retries a failed peer. One card per root within each result set, stable anchor, correct partial status and provenance restricted to eligible listings. |
+| U-CAT-003 | Fully specified and planned | P03-A P07-A | P03-A seeds Dungeon Reset on Atsumaru and Weeb Central plus one exclusive each. P07-A expects 0/2/2/3 distinct works for neither/first/second/both in exhaustive search. Seed recency for each exclusive. Disable either and verify its exclusive also leaves Continue while the shared card survives with one source. Repeat with novel aliases. |
+| U-CAT-004 | Fully specified and planned | P03-A P07-A | P03-A tests strict fullwidth/case variants and verified aliases. With independent title, creator, signature and publisher/year (95), with all automatic conditions met and no truncation, join. Remove publisher/year (80) or tie two candidates and require review. Reject homonyms without evidence. P07-A checks permitted field provenance and fallback after withdrawal, retaining separate language, translation and abridgment scopes even under one proven work. |
+| U-CAT-020 | Fully specified and planned | P03-A P03-C P07-B | P03-A rejects A–C through B when A–C has a negative edge. P07-B opens Report/Correct match from Search and Details, previews and splits a seeded wrong link. Reject stale confirmation. P03-C cuts before and after publication, restarts and checks old or new complete revision only. Undo by new operation on compatible evidence. |
+| U-CAT-005 | Fully specified and planned | P03-C P18-B P23-A | P03-C records original facts before grouping. P18-B replays corrections twice in opposite delivery orders after offline edits. P23-A checks the ledger below through actual surfaces and paired UI-28 journeys. |
+
+### Correction ledger
+
+P18 follows 16/17 and P23 follows 13/20/21/22. Bridge the early storage tests to SYN-02 and DATA-01. Two compatible originals carry distinct completed activity intervals (60 and 90 active seconds, disjoint), exact chapter locators and bookmarks. Give A a category and favorite, B a Ready file. Capture IDs and file digest locally. Grouped Discovery, search, Library and tracking resolve one work with one category, 150 seconds and both attributable histories. Verify edition-correct resume. Split and keep separate, retry old positive evidence, restart and sync. Expect two roots with 60/90 seconds, exact original locators, no copied membership or file, B still opens offline. Ambiguous actions stay on the original with a resolution choice. Compare portable facts on both peers, excluding device-local availability. Concurrent opposite corrections remain pending. Resolve explicitly and verify convergence without duplication. Rejoin on valid evidence and repeat totals. Never infer transfer rights from identity.
+
+Regenerated the trace and matched six amendment texts and 14 assignments across five briefs. Planning evidence only. Android owners owe runs and receipts. P21 and provider owners retain live permission gates. [Implementation Model Recommendation](../MODEL_RECOMMENDATIONS.md#stage-09-a09--implementation-model-recommendation).

@@ -1,0 +1,62 @@
+apply plugin: 'com.android.application'
+
+android {
+    sourceSets.androidTest.assets.srcDir '../../../shared/domain/src/test/resources'
+    if (System.getenv('MANTRA_UCD7_DIR')) {
+        def vectors = tasks.register('copyNormalizationVectors', Copy) {
+            from System.getenv('MANTRA_UCD7_DIR')
+            include 'NormalizationTest.txt'
+            into layout.buildDirectory.dir('generated/identityVectors')
+        }
+        sourceSets.androidTest.assets.srcDir layout.buildDirectory.dir('generated/identityVectors')
+        tasks.configureEach {
+            if (name.contains('AndroidTest') || name.toLowerCase(Locale.ROOT).contains('lint')) dependsOn vectors
+        }
+    }
+    namespace 'org.mantra.reader.app'
+    defaultConfig {
+        applicationId 'org.mantra.reader.sandbox'
+        versionCode = providers.gradleProperty('mantraVersionCode').getOrElse('1').toInteger()
+        if (versionCode < 1) throw new GradleException('Expected positive version')
+        versionName '0.1'
+        testInstrumentationRunner 'org.mantra.reader.app.PhaseInstrumentation'
+    }
+    testBuildType = providers.gradleProperty('mantraTestBuildType').getOrElse('debug')
+    if (!(testBuildType in ['debug','qualification'])) throw new GradleException('Unsupported test variant')
+    buildTypes {
+        debug { applicationIdSuffix '.dev' }
+        release {
+            applicationIdSuffix '.unregistered'
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        qualification {
+            initWith release
+            proguardFiles 'qualification.pro'
+            applicationIdSuffix '.lab'
+            matchingFallbacks = ['release']
+        }
+        profile {
+            initWith qualification
+            matchingFallbacks = ['release']
+        }
+    }
+}
+androidComponents.onVariants(androidComponents.selector().withBuildType('release')) { variant ->
+    def production = providers.gradleProperty('mantraProductionApplicationId')
+    if (production.present) variant.applicationId.set(production)
+}
+dependencies {
+    implementation project(':domain')
+    implementation project(':sources-android')
+    implementation project(':storage-android')
+    implementation project(':ui-android')
+    testImplementation 'junit:junit:4.13.2'
+}
+
+
+
+
+
+

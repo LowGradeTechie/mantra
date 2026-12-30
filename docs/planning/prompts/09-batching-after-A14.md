@@ -1,0 +1,1 @@
+Make it 15 checkpoints per batch, but make the check details itself themselves in the same amount of depth. Do not edit the ones that have been completed till now, but only merge the remaining, and rename them in the same order [checkpoint 15, checkpoint 16, etc.] Then give the updated prompt and chat name.

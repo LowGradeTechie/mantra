@@ -1,0 +1,7 @@
+apply plugin: 'com.android.library'
+android { namespace 'org.mantra.reader.sources' }
+dependencies {
+    implementation project(':domain')
+    implementation 'com.squareup.okhttp3:okhttp:5.3.2'
+    implementation 'org.jsoup:jsoup:1.24.1'
+}

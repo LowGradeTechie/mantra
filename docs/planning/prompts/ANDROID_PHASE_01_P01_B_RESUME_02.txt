@@ -1,0 +1,107 @@
+Resume Android Phase 01 of Mantra from checkpoint P01-B — Physical Device and Signed Package Qualification.
+
+Use GPT-6.2 Sol with High reasoning effort and Standard speed. Follow AGENTS.md and the repository's implementation instructions.
+
+Read the following before beginning:
+- AGENTS.md
+- docs/platforms/android/STATE.md
+- docs/platforms/android/PROGRESS.md
+- docs/platforms/android/ROADMAP.md
+- docs/platforms/android/phases/PHASE_01.md
+- docs/platforms/android/MODEL_RECOMMENDATIONS.md
+- Applicable architecture, performance, requirements matrix and Stage 09 A04/A06 audit entries.
+
+Archive this complete prompt under a unique filename in docs/planning/prompts/ before substantial work.
+
+Current implementation status:
+- P01-A is complete.
+- P01-B host implementation, signed artifact verification, offline rebuilds and emulator package verification have passed.
+- P01-B physical qualification remains outstanding under OPEN-005/LIM-005.
+- P01-C remains unqualified.
+- Phase 02 has not started.
+
+Existing external evidence:
+%LOCALAPPDATA%/Mantra/phase01/
+
+Latest verification evidence:
+%LOCALAPPDATA%/Mantra/phase01/resumeB01/
+
+Use resumeB01/final.csv as the latest source fingerprint inventory. Preserve the original sources.csv, existing lab signer, v1/v2 qualification APKs, signed instrumentation packages, wrong-signer fixture, emulator installations, test markers and all previous verification evidence.
+
+Begin by inspecting available physical hardware and measurement capabilities.
+
+Recheck the actual implementation, latest source fingerprints, Gradle wrapper and distribution checksums, dependency locks, verification metadata, signed receipts and instrumentation identities before trusting the saved checkpoint.
+
+Use the existing Test-Phase01.ps1 Verify and Package modes and the exact resumption procedure documented under “P01-B package recheck” in PROGRESS.md.
+
+Do not repeat completed builds, emulator verification or host checks unnecessarily unless a discrepancy, regression or changed input requires investigation.
+
+Address requirements U-PLT-001, U-PLT-002, U-PLT-003 and U-PER-004.
+
+Qualify the following physical lanes in order:
+
+1. A23-ARM32
+2. GO-ARM32
+3. AOSP-NONGMS
+4. MOD-ARM64 — default page size
+5. MOD-ARM64 — 16 KiB page size
+
+Begin with A23-ARM32 using the universal v1 → armeabi-v7a v2 upgrade path.
+
+For each available lane, verify:
+- Actual hardware eligibility, Android version, ROM integrity, build fingerprint, userspace, process bitness, page size, RAM, storage, battery condition and GMS availability.
+- Compatible standalone and universal APK installations.
+- Universal-to-ABI, ABI-to-universal and same-artifact upgrade paths.
+- Clean installation of each compatible v2 distribution.
+- Installed APK and instrumentation package hashes.
+- Same-signer upgrade with retained application-owned test data.
+- Wrong-signer rejection with unchanged installed APK and retained marker.
+- Application identity, process boundaries, component allowlist and functional smoke checks.
+- Actual installed APK, native libraries, compiled-code and code-cache bytes after fixed compilation.
+- Compliance with the published 9 MiB signed APK and 32 MiB installed-size budgets.
+
+Use only dedicated, authorized test targets. Inspect existing installations before modifying a device.
+
+Never uninstall, downgrade, clear application data, overwrite retained markers or regenerate signing identities to manufacture a passing result.
+
+Use the documented Clean, Seeded and Upgraded recovery procedures where applicable. Preserve interrupted and unsuccessful runs.
+
+Investigate failures to their root cause. Distinguish application defects, observer limitations, tooling failures and environmental restrictions.
+
+Do not infer process bitness from CPU specifications. Do not substitute emulator results for physical acceptance. Missing compiled-code visibility or unconfirmed compilation must leave installed-size qualification open.
+
+If required physical hardware remains unavailable:
+- Verify and record the actual hardware availability.
+- Complete any genuinely outstanding, independently achievable P01-B work.
+- Avoid repeating already verified work without a technical reason.
+- Record the remaining blocked checks, responsible owners, required equipment and exact resumption procedure.
+- Do not fabricate evidence or relax acceptance criteria.
+- Stop when no further meaningful P01-B work is independently achievable.
+
+Persist findings immediately after each meaningful checkpoint and individual device qualification.
+
+Update:
+- docs/platforms/android/STATE.md
+- docs/platforms/android/PROGRESS.md
+- docs/shared/REQUIREMENTS_MATRIX.md
+
+Record actual changes, commands, source fingerprints, artifact identities, device profiles, measurements, verification evidence, failures, unresolved blockers and the exact next action.
+
+Request independent GPT-6.2 Astra High review if an unresolved signing, application identity, initializer, ABI or permission discrepancy requires escalation.
+
+Scope boundary:
+- Work exclusively on P01-B.
+- Do not reopen completed P01-A work without a verified regression.
+- Do not begin independent P01-C benchmark qualification.
+- Do not begin Phase 02.
+- Do not introduce unrelated features, dependencies or architectural changes.
+
+At the end, report:
+1. What was implemented or corrected.
+2. What was independently verified.
+3. Physical qualification results for each required lane.
+4. Remaining blockers and their owners.
+5. Whether P01-B satisfies every published acceptance criterion.
+6. The exact next checkpoint and recommended model configuration.
+
+Stop at the P01-B boundary, even if all its acceptance criteria are satisfied.

@@ -1,0 +1,17 @@
+# Planning roadmap
+
+Planning uses GPT-6.2 Sol at Max reasoning effort. Follow the nine planning stages in order and resume the explicitly requested stage from its verified checkpoint. Each stage updates the matrix, [progress](PLANNING_PROGRESS.md), [state](PLANNING_STATE.md) and [model recommendations](MODEL_RECOMMENDATIONS.md). Stage 08 creates the separate Android implementation phases and maps task-specific implementation recommendations to them.
+
+| Stage | Focus | Evidence required to exit |
+| --- | --- | --- |
+| 01 | Project foundation and canonical requirements | Archive the complete prompt and any amendment. Verify exact requirement wording, stable IDs, initial product flows, acceptance, the working protocol and a self-contained handoff. |
+| 02 | Reference application research | Inspect all five references at identifiable revisions or dated snapshots. Inventory relevant features and small interactions, licensing and asset permissions, Exquisive typography and colors, details and navigation, download internals, reader controls, extension compatibility and actual backup formats. Link findings to user IDs, preserving gaps and evidence owners. |
+| 03 | Official provider research | Defend the required Top 50 distinct active launch catalogs with popularity, readership, region and market evidence. Record full native, partial or external access with authorized capabilities, limits and evidence for each. Preserve lifecycle history and reconcile reopened slots. Document a separate rollout path to hundreds of verified directory entries. |
+| 04 | Core technical architecture and performance | Define portable contracts and Android bindings for canonical identity, isolation, secure storage, providers and resource management. Compare stack and Android version choices against downstream requirements. Establish measurable budgets, physical low-end profiles and regression procedures. |
+| 05 | Readers, downloads and local content | Specify engines, formats and restrictions, chapter reconciliation and substitution, queue state and recovery, offline storage and media-specific acceptance cases grounded in Stage 02. |
+| 06 | Tracking, synchronization and migration | Specify tracking and time accounting, update scheduling, privacy boundaries, provider-specific sync including optional files, interruption and corruption recovery, and fixture-backed migration contracts. |
+| 07 | UI, UX, branding and animations | Specify layouts, component states, design system, original identity and production assets, both wheels, handedness, accessibility, offline onboarding, adaptive covers and motion/performance acceptance. |
+| 08 | Implementation phase generation | Create ordered Android phase briefs with dependencies, applicable shared contracts, file scope, acceptance evidence, restart instructions and task-specific model and reasoning recommendations. |
+| 09 | Final audit and implementation readiness | Trace user and inherited IDs through evidence, decisions, specifications, phases and acceptance. Resolve contradictions and document remaining prerequisites with owners, evidence and release effects. |
+
+Use the [planning resumption procedure](../../AGENTS.md#resuming-planning) or [implementation resumption procedure](../../AGENTS.md#resuming-implementation) when work is interrupted. Archive dedicated continuation prompts when supplied and link them from the applicable state.

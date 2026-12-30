@@ -1,0 +1,1 @@
+Merge the small and related phases which shouldn't consume many credits into multiple big ones, and keep the big ones as they are without changing anything. You can rearrange them and re-number them.

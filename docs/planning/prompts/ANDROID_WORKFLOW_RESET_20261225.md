@@ -1,0 +1,3 @@
+Okay, so if I am not wrong each of the phases [from 1 to however many there are], they are split into sub-phases as well, which I will have to run separately in each chat. But I don't want that. I want each phase to be completed in one chat, so get rid of that multiple-sub-phases-for-maximum-quality thing. [it will still have good quality either ways, but I don't want to run multiple chats for each phase as that is a hassle, and completely unnecessary.] 
+First, delete all the changes made for Phase 1 till now [I only did a few as that was what's required- so delete any changes made and then update the Phase prompts.]
+And, remove the "Use this model for this phase" thingy entirely because I will pick the model I want.

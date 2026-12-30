@@ -1,0 +1,33 @@
+# Working on Mantra
+
+## Start or resume
+
+1. Identify the explicitly requested planning stage or implementation phase. Read this file, the applicable state, progress and roadmap, then the authoritative requirements and matrix entries for the work. Start from repository records. Load only the linked contracts, files and evidence needed for the unit.
+2. Save the complete incoming stage or phase prompt in `docs/planning/prompts/` before substantial work. Use a unique stage or phase filename. Preserve older prompts and baseline revisions. Save each amendment separately and record which requirements it changes.
+3. Inspect the actual files, evidence and verification results claimed by the previous checkpoint. Repair a recoverable gap in scope or record the dependency. Resume from the first outstanding checkpoint.
+4. Record the active unit, prompt path, verified inputs, completed checkpoints, remaining tasks and exact next action in the applicable state. Update progress and state after meaningful checkpoints and before yielding. Record blockers, conflicts, deviations and unresolved questions with affected IDs and owners.
+
+### Resuming planning
+
+Read [planning state](docs/planning/PLANNING_STATE.md) and the current stage prompt, including its amendments. Reopen a completed checkpoint when an in-scope gap or later requirement changes its evidence. Carry forward verified decisions, reassess only affected items and record the next action or research batch by stable ID.
+
+### Resuming implementation
+
+1. Interpret “Begin phase 4” as Android Phase 04 unless the request names another platform. Normalize numeric phase IDs to two digits. Read [Android state](docs/platforms/android/STATE.md), [progress](docs/platforms/android/PROGRESS.md), the [roadmap](docs/platforms/android/ROADMAP.md), and the requested file under `docs/platforms/android/phases/` (for example, `PHASE_04.md`). For other platforms use their own state, progress, roadmap and phase brief.
+2. Run the entire requested phase in one chat using the user’s chosen model. Lettered tasks are internal checkpoints. Save evidence and continue automatically without asking for another prompt or chat. Complete all unblocked work before yielding for a genuine blocker. Historical model recommendations have no authority. Load only the accepted specifications, matrix rows, dependency evidence and source files needed for the next task. Archive the incoming prompt or phase command under a unique filename as above.
+3. Verify dependency outputs, current source, migrations, build state and the smallest relevant reproducible test before trusting a saved checkpoint. Preserve valid changes, fixtures and already committed data. Resume the first incomplete checkpoint from repository records, including after an interruption, usage limit, network or power loss, process termination, model change or a fresh conversation.
+4. Implement only the requested phase. Reuse existing components, utilities, interfaces and patterns. Prefer proven lightweight approaches and avoid redundant code, dependencies and premature abstractions. Investigate failed checks to root cause before retrying. Keep low-end performance, privacy, integrity, reliability, compatibility, accessibility and regression testing in each feature's normal work.
+5. Keep accepted architecture and design contracts. Make localized decisions inside those contracts. If a significant deviation is necessary, record the evidence, alternatives, affected IDs and migrations in the relevant decision register and obtain the review called for by the brief before landing it.
+6. After each meaningful step update platform state and progress and the affected [requirements matrix](docs/shared/REQUIREMENTS_MATRIX.md) rows. Record the active task, actual changes, invocation, build, ABI/device or fixture, test results, blockers, deviations and reproducible next action. Run the brief's builds, tests, benchmarks and prerequisite regressions. Keep mocks, placeholders, missing functionality and unverified results open with their specific disposition. Surface scope omissions or blocked requirements immediately and give each an owner and evidence needed to proceed.
+7. Close a phase only when its published acceptance conditions are satisfied. Record what the next conversation must verify and stop at the requested phase boundary. A brief that has yet to be generated provides no implementation authorization or specification.
+
+## Plan and implement
+
+- Work within the requested unit. Explore downstream dependencies before finalizing foundational decisions. Reuse established research, components and contracts.
+- Trace each explicit requirement and each researched feature to stable IDs. Preserve examples, exceptions, both media categories, smaller interactions and negative requirements when splitting work. Retain old IDs when refining or superseding records.
+- Keep shared product behavior and contracts in docs/shared/ and Android bindings, benchmark setup and delivery details in docs/platforms/android/. Record decisions with scope, rationale, evidence, affected IDs, status and any validation trigger. Update dependent documents together when resolving a conflict.
+- Gather sufficient authoritative evidence, inspect actual implementations where relevant, compare credible alternatives and resolve material design decisions. Record source URLs, inspected revisions or snapshot dates, verification dates, observed behavior and limitations. Mark assumptions and provisional contracts with owners and validation triggers.
+- Specify flows, core algorithms, data structures, schemas, ownership, interfaces and persistence. Define layouts, dimensions, states, accessibility, timing and interaction physics where applicable. Specify integration and security boundaries, offline and exceptional states, compatibility, adaptive behavior, performance budgets, recovery and concrete acceptance tests. Implementation follows accepted contracts and records new conflicts at their source.
+- Prefer proven lightweight approaches. Inspect targeted evidence, diagnose root causes and measure behavior on low-end targets throughout development. Justify dependencies and abstractions by the problem they solve and eliminate redundant processing.
+- Verify actual artifacts against the matrix before marking a checkpoint complete. Record what was checked and what remains open. Track planning coverage, implementation and runtime verification separately. Mocked, incomplete and unverified functionality remains open at the corresponding status.
+- At planning stage exit, update progress and state with the exact next action and stop at the requested boundary. The approved roadmap and phase briefs determine implementation scope.
