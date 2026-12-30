@@ -1,5 +1,7 @@
 # Working on Mantra
 
+On Linux x86_64, use [the Cloud workflow](docs/platforms/android/CLOUD.md). Run `bash scripts/cloud.sh check` from the repository root for offline Android host checks. Use `bash scripts/cloud.sh gradle :domain:test` for a focused run. Report emulator gates separately. A host build cannot close them.
+
 ## Start or resume
 
 1. Identify the explicitly requested planning stage or implementation phase. Read this file, the applicable state, progress and roadmap, then the authoritative requirements and matrix entries for the work. Start from repository records. Load only the linked contracts, files and evidence needed for the unit.
