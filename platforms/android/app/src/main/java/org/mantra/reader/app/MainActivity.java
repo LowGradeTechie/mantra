@@ -3,14 +3,12 @@ package org.mantra.reader.app;
 import android.app.Activity;
 import android.os.Bundle;
 import android.view.View;
-import android.widget.LinearLayout;
-import android.widget.RadioButton;
-import android.widget.RadioGroup;
-import android.widget.ScrollView;
 import android.widget.TextView;
+import org.mantra.reader.ui.navigation.ShellView;
 
 public final class MainActivity extends Activity {
-    private boolean novels;
+    private ShellView shell;
+    private String restored;
     private boolean reported;
 
     @Override protected void onCreate(Bundle state) {
@@ -19,7 +17,7 @@ public final class MainActivity extends Activity {
             finish();
             return;
         }
-        novels = state != null && state.getBoolean("novels");
+        restored = state == null ? null : state.getString("ordinary.shell");
         open();
     }
 
@@ -41,53 +39,54 @@ public final class MainActivity extends Activity {
             setContentView(retry);
         };
         waiting.postDelayed(failure,10000);
-        ((MantraApplication)getApplication()).open(() -> runOnUiThread(() -> {
+        MantraApplication app=(MantraApplication)getApplication();
+        app.loadShell(values -> runOnUiThread(() -> {
             if (request != route || isFinishing() || isDestroyed()) return;
             route++;
             waiting.removeCallbacks(failure);
-            library();
+            shell=new ShellView(this,values,restored,getString(R.string.app_name),getString(R.string.tagline),
+                    (key,value,done)->app.write(key,value,ok->runOnUiThread(()->done.accept(ok))));
+            setContentView(shell.window);
+            shell.window.post(()->app.font(()->runOnUiThread(shell::fontReady)));
             ready = true;
             onWindowFocusChanged(hasWindowFocus());
         }), () -> runOnUiThread(failure));
     }
 
-    private void library() {
-        ScrollView scroll = new ScrollView(this);
-        scroll.setFitsSystemWindows(true);
-        LinearLayout body = new LinearLayout(this);
-        body.setOrientation(LinearLayout.VERTICAL);
-        int unit = Math.round(8 * getResources().getDisplayMetrics().density);
-        body.setPadding(3 * unit, 4 * unit, 3 * unit, 4 * unit);
-        scroll.addView(body);
-        TextView title = new TextView(this);
-        title.setText(R.string.library);
-        title.setTextSize(30);
-        title.setTextColor(0xff152e29);
-        body.addView(title);
-        RadioGroup media = new RadioGroup(this);
-        media.setPadding(0, 2 * unit, 0, 2 * unit);
-        for (int label : new int[]{R.string.comics, R.string.novels}) {
-            RadioButton option = new RadioButton(this);
-            option.setId(View.generateViewId());
-            option.setText(label);
-            option.setMinHeight(6 * unit);
-            media.addView(option);
-        }
-        body.addView(media);
-        TextView empty = new TextView(this);
-        empty.setTextSize(18);
-        empty.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
-        body.addView(empty);
-        media.setOnCheckedChangeListener((group, id) -> {
-            novels = id == group.getChildAt(1).getId();
-            empty.setText(novels ? R.string.empty_novels : R.string.empty_comics);
-        });
-        media.check(media.getChildAt(novels ? 1 : 0).getId());
-        setContentView(scroll);
+    // API 23–32 fallback. BackBinding registers platform dispatch at 33+ only on demand.
+    @android.annotation.SuppressLint("GestureBackNavigation")
+    @Override public void onBackPressed() {
+        if (android.os.Build.VERSION.SDK_INT>=33 || shell==null || !shell.back()) super.onBackPressed();
+    }
+
+    @Override public boolean onKeyUp(int code,android.view.KeyEvent event) {
+        if (code==android.view.KeyEvent.KEYCODE_ESCAPE && shell!=null && shell.back()) return true;
+        return super.onKeyUp(code,event);
+    }
+
+    @Override protected void onResume() {
+        super.onResume();
+        if (shell!=null) shell.resume();
+    }
+
+    @Override protected void onPause() {
+        if (shell!=null) shell.pause();
+        super.onPause();
+    }
+
+    @Override public void onTrimMemory(int level) {
+        super.onTrimMemory(level);
+        if (shell!=null && level>=TRIM_MEMORY_RUNNING_LOW) shell.pressure();
+    }
+
+    @Override protected void onDestroy() {
+        route++;
+        if (shell!=null) shell.destroy();
+        super.onDestroy();
     }
 
     @Override protected void onSaveInstanceState(Bundle state) {
-        state.putBoolean("novels", novels);
+        state.putString("ordinary.shell",shell==null ? restored : shell.save());
         super.onSaveInstanceState(state);
     }
 

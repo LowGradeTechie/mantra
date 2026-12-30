@@ -705,17 +705,17 @@ For P20-A–C use the [Phase 20 acceptance trace](../platforms/android/phases/PH
 
 | Requirement | Owning and integration tasks | Acceptance trace |
 | --- | --- | --- |
-| U-IDN-001 | P04-A, P23-C | UI-01, release identity |
-| U-IDN-002 | P04-A, P23-C | UI-01, release identity |
+| U-IDN-001 | P04-A, P23-C | UI-01, release identity [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
+| U-IDN-002 | P04-A, P23-C | UI-01, release identity [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
 | U-IDN-003 | P23-C | Signed public APKs, source and notices |
 | U-IDN-004 | P23-A, P22-C | UI-28, TRK-01, RDR-01/02 |
 | U-REF-001 | P23-A, P07-A, P07-B, P09-A, P11-B, P12-B | ZAN inherited exits, UI-04/09/10/17/18 |
-| U-REF-002 | P04-A | UI-01/02 |
+| U-REF-002 | P04-A | UI-01/02 [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
 | U-REF-003 | P14-A, P14-B, P14-C, P03-B | DLD-01–06, CNT-01 [03 port verified](../platforms/android/PROGRESS.md#phase-03-verification-record) |
 | U-REF-004 | P11-A, P11-B, P10-B, P15-B | RDR-01/03/04, LOC-01, UI-15/17 |
 | U-REF-005 | P05-B, P05-C, P17-B, P12-C | SRC-01/04, MIG-01, CNT-02/03 |
 | U-REF-006 | P23-A | 47 linked inherited cases, UI-28 |
-| U-REF-007 | P23-C, P04-A, P05-B, P13-A | Rights/notice inventory, UI-01, SRC-01, ABI/SBOM |
+| U-REF-007 | P23-C, P04-A, P05-B, P13-A | Rights/notice inventory, UI-01, SRC-01, ABI/SBOM [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
 | U-REF-008 | P23-A, P17-B, P14-A | Pinned feature and producer provenance vs shipped acceptance receipts |
 | U-PLT-001 | P01-B, P23-B, P23-C | PERF-02, signed ABI/upgrade and universal checks |
 | U-PLT-002 | P01-B, P23-B, P23-C | PERF-02, signed ABI/upgrade and universal checks |
@@ -726,7 +726,7 @@ For P20-A–C use the [Phase 20 acceptance trace](../platforms/android/phases/PH
 | U-PLT-006 | P01-C, P23-B | PERF-01–10, emulator traces and regression controls |
 | U-PLT-007 | P01-C, P23-B | PERF-01–10, emulator traces and regression controls |
 | U-PLT-008 | P01-C, P23-B | PERF-01–10, emulator traces and regression controls |
-| U-PLT-009 | P01-C, P04-C, P07-C, P11-B | UI-14, PERF-04/05/06A |
+| U-PLT-009 | P01-C, P04-C, P07-C, P11-B | UI-14, PERF-04/05/06A [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
 | U-PLT-010 | P02-C, P10-A, P15-B, P23-A | [Offline integrity, secure storage and interruption recovery](../planning/audits/STAGE_09_A04.md), DATA-01/02, STORE-01/02, INC-01–03 |
 | U-PLT-011 | P19-A, P19-B, P21-A | CLD-01/02, OFF-S-007, [direct sync and offline core without mandatory backend or self-hosting](../planning/audits/STAGE_09_A04.md) |
 | U-PLT-013 | P01-A, P18-A, P17-A | SYN-01, DATA-04, portable restore. [A05](../planning/audits/STAGE_09_A05.md) Independent native restore and SYN-01/05 exchange of the same two-media facts |
@@ -736,7 +736,7 @@ For P20-A–C use the [Phase 20 acceptance trace](../platforms/android/phases/PH
 | U-PER-002 | P01-C, P11-B, P12-A | PERF-02/06A, all-process PSS [A06](../planning/audits/STAGE_09_A06.md) |
 | U-PER-003 | P09-C, P11-B, P12-A, P23-B | PERF-02/04/06/07, CPU, counters or legacy proxies [A06](../planning/audits/STAGE_09_A06.md) |
 | U-PER-004 | P01-B, P13-A, P19-B, P23-B | PERF-02, APK and installed-size budgets [A06](../planning/audits/STAGE_09_A06.md) |
-| U-PER-005 | P04-B, P09-C, P23-B | PERF-04 and UI-14 [A06](../planning/audits/STAGE_09_A06.md) |
+| U-PER-005 | P04-B, P09-C, P23-B | PERF-04 and UI-14 [A06](../planning/audits/STAGE_09_A06.md) [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
 | U-PER-006 | P07-C, P11-B | PERF-05/06A, sampled cover and visible tile [A06](../planning/audits/STAGE_09_A06.md) |
 | U-PER-007 | P02-A, P02-B, P03-C, P06-A | PERF-03, STORE-03 [A06](../planning/audits/STAGE_09_A06.md) [03-C readiness open](../platforms/android/PROGRESS.md#phase-03-readiness-comparison) |
 | U-PER-008 | P11-B, P12-A, P12-C | PERF-06/06A, both-media transitions [A07](../planning/audits/STAGE_09_A07.md) |
@@ -852,9 +852,9 @@ For P20-A–C use the [Phase 20 acceptance trace](../platforms/android/phases/PH
 | U-MIG-008 | P17-D | MIG-03/04, UI-25 and relink [A16 cases](../planning/audits/STAGE_09_A16.md#acceptance) |
 | U-MIG-009 | P17-D | MIG-03/04, UI-25 and relink [A16 cases](../planning/audits/STAGE_09_A16.md#acceptance) |
 | U-MIG-010 | P17-A, P17-D | MIG-04/05, PERF-10B [A16 cases](../planning/audits/STAGE_09_A16.md#acceptance) |
-| U-VIS-001 | P04-A, P23-C | UI-01/02 and release assets |
-| U-VIS-002 | P04-A, P23-C | UI-01/02 and release assets |
-| U-WHL-001 | P22-B, P04-B | UI-03/26 |
+| U-VIS-001 | P04-A, P23-C | UI-01/02 and release assets [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
+| U-VIS-002 | P04-A, P23-C | UI-01/02 and release assets [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
+| U-WHL-001 | P22-B, P04-B | UI-03/26 [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
 | U-WHL-002 | P09-A | UI-04/06, both physical sides |
 | U-WHL-003 | P09-A | UI-04/06, both physical sides |
 | U-WHL-004 | P09-A | UI-04/06, both physical sides |
@@ -871,13 +871,13 @@ For P20-A–C use the [Phase 20 acceptance trace](../platforms/android/phases/PH
 | U-LWH-002 | P09-B, P09-C | UI-05–07, PERF-04 |
 | U-LWH-004 | P09-B, P09-C | UI-05–07, PERF-04 |
 | U-LWH-003 | P06-B, P09-B | UI-05/08 |
-| U-NAV-001 | P04-B, P09-A | UI-03/04 |
-| U-NAV-002 | P04-B, P09-A | UI-03/04 |
+| U-NAV-001 | P04-B, P09-A | UI-03/04 [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
+| U-NAV-002 | P04-B, P09-A | UI-03/04 [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
 | U-NAV-003 | P07-A | UI-09, ID-MEDIA-02 |
-| U-NAV-004 | P04-B, P15-B, P16-C, P23-A | UI-03/15/21/28, all required drawer routes |
-| U-NAV-005 | P04-B, P15-B, P16-C, P23-A | UI-03/15/21/28, all required drawer routes |
-| U-NAV-006 | P04-C, P09-C | UI-03/06/27, same-command conventional paths |
-| U-NAV-007 | P04-C, P22-C | UI-14/27/28, relevant settings and pressure policy |
+| U-NAV-004 | P04-B, P15-B, P16-C, P23-A | UI-03/15/21/28, all required drawer routes [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
+| U-NAV-005 | P04-B, P15-B, P16-C, P23-A | UI-03/15/21/28, all required drawer routes [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
+| U-NAV-006 | P04-C, P09-C | UI-03/06/27, same-command conventional paths [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
+| U-NAV-007 | P04-C, P22-C | UI-14/27/28, relevant settings and pressure policy [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
 | U-COV-001 | P07-C | UI-13, PERF-05 |
 | U-COV-002 | P07-C | UI-13, PERF-05 |
 | U-COV-003 | P07-C | UI-13, PERF-05 |
@@ -898,15 +898,15 @@ For P20-A–C use the [Phase 20 acceptance trace](../platforms/android/phases/PH
 | REF-F-ZAN-006 | P11-A, P11-B | RDR-01/03, UI-17 |
 | REF-F-ZAN-007 | P12-A, P12-B | RDR-02/03, UI-18 |
 | REF-F-ZAN-008 | P17-B | MIG-01, UI-25 |
-| REF-F-ZAN-009 | P04-B, P09-C | UI-03/14/06, UI-27 settings regression, DEC-041 |
+| REF-F-ZAN-009 | P04-B, P09-C | UI-03/14/06, UI-27 settings regression, DEC-041 [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
 | REF-F-ZAN-010 | P07-B | UI-10, Details partial state |
 | REF-F-ZAN-011 | P07-B, P11-A, P12-B, P14-A | UI-10/16/19, bookmark, grouping, no chapter publication dates |
-| REF-F-ZAN-012 | P06-B, P04-C | UI-08/27 |
+| REF-F-ZAN-012 | P06-B, P04-C | UI-08/27 [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
 | REF-F-ZAN-013 | P11-B, P12-A | RDR-04, PERF-06A |
 | REF-F-ZAN-014 | P11-B, P12-B, P10-C | RDR-05, authorized exports/source website |
-| REF-F-EXQ-001 | P04-A, P04-C | UI-01/02/14, OFL and multilingual fallbacks |
-| REF-F-EXQ-002 | P04-A, P04-C | UI-01/02/14, OFL and multilingual fallbacks |
-| REF-F-EXQ-003 | P04-A, P04-C | UI-01/02/14, OFL and multilingual fallbacks |
+| REF-F-EXQ-001 | P04-A, P04-C | UI-01/02/14, OFL and multilingual fallbacks [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
+| REF-F-EXQ-002 | P04-A, P04-C | UI-01/02/14, OFL and multilingual fallbacks [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
+| REF-F-EXQ-003 | P04-A, P04-C | UI-01/02/14, OFL and multilingual fallbacks [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
 | REF-F-KOT-001 | P11-B | UI-17, RDR-01/03, mode detection |
 | REF-F-KOT-002 | P11-A, P12-C | RDR-03/04, UI-16, toggles and seek |
 | REF-F-KOT-003 | P10-B, P10-C, P15-A, P15-B, P07-A, P16-C | LOC-01/09, UI-09/15/20/21/22 |
@@ -920,7 +920,7 @@ For P20-A–C use the [Phase 20 acceptance trace](../platforms/android/phases/PH
 | REF-F-RED-005 | P14-C | DLD-04, STORE-01, UI-19 |
 | REF-F-RED-006 | P03-B, P07-B | CNT-01, UI-10 [03 port verified](../platforms/android/PROGRESS.md#phase-03-verification-record) |
 | REF-F-RED-007 | P17-B, P17-D | MIG-01/03/05, UI-25 |
-| REF-F-RED-008 | P04-C, P05-C, P07-A, P11-C, P15-C, P16-C | UI-09/12/15/17/21, CNT-02 and UPD-03 |
+| REF-F-RED-008 | P04-C, P05-C, P07-A, P11-C, P15-C, P16-C | UI-09/12/15/17/21, CNT-02 and UPD-03 [04 evidence, verification open](../platforms/android/PROGRESS.md#phase-04--brand-accessible-shell-and-conventional-routes) |
 | REF-F-RED-009 | P14-B, P14-C | DLD-03/04/06, UI-19 |
 | REF-F-RED-010 | P10-A, P14-C, P11-C, P12-C | DLD-05, LOC-09/11, CNT-04 |
 | REF-F-RED-011 | P07-A, P11-B, P15-C | UI-09/15/17, dismissal and masking Undo |

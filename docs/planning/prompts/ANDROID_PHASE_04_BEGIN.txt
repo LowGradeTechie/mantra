@@ -1,0 +1,1 @@
+Begin Android Phase 04 and finish it. I authorize proceeding with Phase 04 while Phase 03’s emulator performance verification remains pending. Preserve all outstanding verification requirements for later testing. Do not mark Phase 03 as fully verified.

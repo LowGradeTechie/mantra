@@ -2,5 +2,6 @@ apply plugin: 'com.android.library'
 android { namespace 'org.mantra.reader.ui' }
 dependencies {
     implementation project(':domain')
+    testImplementation 'junit:junit:4.13.2'
     implementation 'androidx.recyclerview:recyclerview:1.4.0'
 }

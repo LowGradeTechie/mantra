@@ -1,0 +1,7 @@
+<resources>
+    <dimen name="target">48dp</dimen>
+    <dimen name="row">56dp</dimen>
+    <dimen name="gutter">8dp</dimen>
+    <dimen name="ring">2dp</dimen>
+    <dimen name="rounding">20dp</dimen>
+</resources>

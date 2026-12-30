@@ -1,0 +1,6 @@
+<resources>
+    <style name="LibraryTheme" parent="LibraryBase">
+        <item name="android:windowSplashScreenBackground">@color/launcher_base</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_mantra_foreground</item>
+    </style>
+</resources>

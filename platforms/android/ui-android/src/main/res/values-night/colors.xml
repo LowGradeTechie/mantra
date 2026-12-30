@@ -1,0 +1,15 @@
+<resources>
+    <color name="surface_page">#0A0A0C</color>
+    <color name="surface_panel">#15151A</color>
+    <color name="surface_raised">#202029</color>
+    <color name="text_primary">#FDFDFD</color>
+    <color name="text_secondary">#BBB8C4</color>
+    <color name="text_quiet">#A4A0AD</color>
+    <color name="outline_control">#777382</color>
+    <color name="accent_fill">#C41E3A</color>
+    <color name="accent_pressed">#A71831</color>
+    <color name="accent_onfill">#FDFDFD</color>
+    <color name="accent_ink">#FF8294</color>
+    <color name="selection_bg">#3B1C26</color>
+    <color name="focus_ring">#FFACB7</color>
+</resources>

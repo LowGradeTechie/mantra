@@ -6,6 +6,6 @@ public final class ExportEligibility {
                                      StoreResult<String> result, PreferenceKey key) {
         return authority.live(cap) && cap.kind == ScopeCapability.Kind.ORDINARY &&
             result.scope == cap && result.code == StoreResult.Code.OK &&
-            key != null && key.accepts(result.value);
+            key != null && key.portable() && key.accepts(result.value);
     }
 }

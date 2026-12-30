@@ -1,0 +1,48 @@
+<resources>
+    <string name="open_menu">Open menu</string>
+    <string name="search">Search</string>
+    <string name="saving">Saving…</string>
+    <string name="retry">Change could not be saved. Retry</string>
+    <string name="unavailable">%1$s unavailable until %2$s is enabled.</string>
+    <string-array name="routes">
+        <item>Library</item><item>Discovery</item><item>Menu</item><item>Search</item>
+        <item>Settings</item><item>About</item><item>Official Sources</item><item>Updates</item>
+        <item>Downloads</item><item>Statistics</item><item>Extensions</item><item>Local files</item><item>Incognito</item>
+    </string-array>
+    <string-array name="leaf_names">
+        <item>Appearance</item><item>Handedness</item><item>Navigation</item>
+        <item>Comics default category</item><item>Novels default category</item>
+        <item>Motion</item><item>E-ink</item><item>Low effects</item><item>Data saver</item>
+    </string-array>
+    <string-array name="sections">
+        <item>Appearance and navigation</item><item>Accessibility and performance</item>
+    </string-array>
+    <string-array name="effects">
+        <item>Choose the colors for all screens.</item>
+        <item>Place the menu on a physical side. System uses the right.</item>
+        <item>Conventional controls are active. Wheels are not yet available.</item>
+        <item>Used when there is no remembered Comics category.</item>
+        <item>Used when there is no remembered Novels category.</item>
+        <item>System animation limits and E-ink override Standard.</item>
+        <item>Use neutral controls and remove transitions.</item>
+        <item>Limit decorative effects even on faster devices.</item>
+        <item>Limit effects and speculative previews. Network features are unavailable.</item>
+    </string-array>
+    <string-array name="categories">
+        <item>Plan to Read</item><item>Reading</item><item>On Hold</item><item>Completed</item><item>Dropped</item>
+    </string-array>
+    <string name="settings_search">Search settings</string>
+    <string name="no_matches">No matching settings</string>
+    <string name="tier">Effective rendering · %1$s</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="favorites">Favorites</string>
+    <string name="categories_tab">Categories</string>
+    <string name="empty_favorites">No favorites yet</string>
+    <string name="empty_discovery">No sources available offline</string>
+    <string name="empty_search">No local results</string>
+    <string name="media">Media</string>
+    <string name="both">Both</string>
+    <string name="empty_library">No %1$s in your library</string>
+    <string name="font_notice">Mantra Display Bold · Derived from Inter Tight 3.004 · SIL Open Font License 1.1</string>
+</resources>
